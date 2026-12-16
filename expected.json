@@ -1,0 +1,22 @@
+[
+  [
+    {
+      "id": "A",
+      "sport": "Football"
+    },
+    {
+      "id": "B",
+      "sport": "Tennis"
+    },
+    {
+      "id": "C",
+      "sport": "Basketball"
+    }
+  ],
+  [
+    {
+      "id": "C",
+      "sport": "Basketball"
+    }
+  ]
+]
