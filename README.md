@@ -4,7 +4,7 @@
 
 **Can words find a picture of a ball?** A shopper types orange basketball. A shared embedding model can put that phrase and the catalogue images on the same map, even when the file names are just letters.
 
-The Python project encodes each picture once, then encodes your words with the matching text model. Origin Chain compares the vectors and returns picture labels.
+The Python project encodes each picture once, then encodes your words with the matching text model. OriginChainDB compares the vectors and returns picture labels.
 
 ## Get the project
 
