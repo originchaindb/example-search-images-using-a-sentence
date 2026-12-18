@@ -1,6 +1,6 @@
 # Search images using a sentence
 
-**Sports merchandise** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3502) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#search-images-using-a-sentence)
+**Sports merchandise** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3502)
 
 **Can words find a picture of a ball?** A shopper types orange basketball. A shared embedding model can put that phrase and the catalogue images on the same map, even when the file names are just letters.
 
